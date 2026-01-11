@@ -1,0 +1,66 @@
+.section-2 {
+  background: #fff5f5;
+  position: relative;
+}
+
+.love-letter-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.15;
+  z-index: 0;
+}
+
+.love-letter-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.glowing-heart {
+  margin-bottom: 2rem;
+  animation: glow 2s ease-in-out infinite;
+  filter: drop-shadow(0 0 20px rgba(214, 52, 71, 0.5));
+}
+
+.glowing-heart svg {
+  display: block;
+  margin: 0 auto;
+}
+
+.love-message {
+  font-size: 2rem;
+  color: #d63447;
+  font-weight: 400;
+  max-width: 800px;
+  line-height: 1.6;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.heart-particles {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.heart-particle {
+  position: absolute;
+  opacity: 0.7;
+}
+
+@media (max-width: 768px) {
+  .glowing-heart svg {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .love-message {
+    font-size: 1.5rem;
+  }
+}

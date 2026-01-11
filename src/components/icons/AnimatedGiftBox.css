@@ -1,0 +1,39 @@
+.animated-gift-box {
+  filter: drop-shadow(0 10px 30px rgba(214, 52, 71, 0.3));
+  transition: transform 0.3s ease;
+}
+
+.animated-gift-box:hover {
+  transform: scale(1.05);
+}
+
+.sparkle {
+  animation: sparkleGlow 2s ease-in-out infinite;
+}
+
+.sparkle-1 {
+  animation-delay: 0s;
+}
+
+.sparkle-2 {
+  animation-delay: 0.5s;
+}
+
+.sparkle-3 {
+  animation-delay: 1s;
+}
+
+.sparkle-4 {
+  animation-delay: 1.5s;
+}
+
+@keyframes sparkleGlow {
+  0%, 100% {
+    opacity: 0.3;
+    r: 2;
+  }
+  50% {
+    opacity: 1;
+    r: 4;
+  }
+}
